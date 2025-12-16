@@ -9,9 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@zxing/browser": "^0.1.5",
+    "html5-qrcode": "^2.3.8",
     "next": "16.0.10",
     "react": "19.2.1",
-    "react-dom": "19.2.1"
+    "react-dom": "19.2.1",
+    "serverless-mysql": "^2.1.0"
   },
   "devDependencies": {
     "@types/node": "^20",
