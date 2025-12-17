@@ -132,10 +132,12 @@
 }
 
 .field {
+  color: #111827;
   margin-top: 10px;
 }
 
 .label {
+  color: #111827;
   display: block;
   margin-bottom: 6px;
   font-weight: 700;
@@ -182,10 +184,12 @@
 }
 
 .results {
+  color: #111827;
   margin-top: 18px;
 }
 
 .pre {
+  color: #111827;
   background: rgba(0, 0, 0, 0.06);
   border-radius: 6px;
   padding: 10px;
